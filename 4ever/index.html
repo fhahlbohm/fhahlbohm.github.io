@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <title>4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids</title>
+
+    <meta name="description" content="Representing dynamic scenes with 4D ellipsoids enables exact real-time rendering of volumetric video."/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:image" content="https://fhahlbohm.github.io/4ever/assets/4ever_og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids"/>
+    <meta property="og:description" content="Representing dynamic scenes with 4D ellipsoids enables exact real-time rendering of volumetric video."/>
+
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:site" content="https://fhahlbohm.github.io/4ever/"/>
+    <meta name="twitter:title" content="4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids"/>
+    <meta name="twitter:description" content="Representing dynamic scenes with 4D ellipsoids enables exact real-time rendering of volumetric video."/>
+    <meta name="twitter:image" content="https://fhahlbohm.github.io/4ever/assets/4ever_tw.jpg"/>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 3 63 53'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0.000' stop-color='%233f7a66' stop-opacity='0.970'/%3E%3Cstop offset='0.200' stop-color='%233f7a66' stop-opacity='0.963'/%3E%3Cstop offset='0.350' stop-color='%233f7a66' stop-opacity='0.944'/%3E%3Cstop offset='0.450' stop-color='%233f7a66' stop-opacity='0.917'/%3E%3Cstop offset='0.550' stop-color='%233f7a66' stop-opacity='0.870'/%3E%3Cstop offset='0.620' stop-color='%233f7a66' stop-opacity='0.816'/%3E%3Cstop offset='0.690' stop-color='%233f7a66' stop-opacity='0.735'/%3E%3Cstop offset='0.750' stop-color='%233f7a66' stop-opacity='0.637'/%3E%3Cstop offset='0.800' stop-color='%233f7a66' stop-opacity='0.531'/%3E%3Cstop offset='0.850' stop-color='%233f7a66' stop-opacity='0.401'/%3E%3Cstop offset='0.890' stop-color='%233f7a66' stop-opacity='0.282'/%3E%3Cstop offset='0.920' stop-color='%233f7a66' stop-opacity='0.190'/%3E%3Cstop offset='0.950' stop-color='%233f7a66' stop-opacity='0.101'/%3E%3Cstop offset='0.970' stop-color='%233f7a66' stop-opacity='0.049'/%3E%3Cstop offset='0.985' stop-color='%233f7a66' stop-opacity='0.018'/%3E%3Cstop offset='1.000' stop-color='%233f7a66' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3CradialGradient id='r'%3E%3Cstop offset='0.000' stop-color='%23b5434f' stop-opacity='0.970'/%3E%3Cstop offset='0.200' stop-color='%23b5434f' stop-opacity='0.963'/%3E%3Cstop offset='0.350' stop-color='%23b5434f' stop-opacity='0.944'/%3E%3Cstop offset='0.450' stop-color='%23b5434f' stop-opacity='0.917'/%3E%3Cstop offset='0.550' stop-color='%23b5434f' stop-opacity='0.870'/%3E%3Cstop offset='0.620' stop-color='%23b5434f' stop-opacity='0.816'/%3E%3Cstop offset='0.690' stop-color='%23b5434f' stop-opacity='0.735'/%3E%3Cstop offset='0.750' stop-color='%23b5434f' stop-opacity='0.637'/%3E%3Cstop offset='0.800' stop-color='%23b5434f' stop-opacity='0.531'/%3E%3Cstop offset='0.850' stop-color='%23b5434f' stop-opacity='0.401'/%3E%3Cstop offset='0.890' stop-color='%23b5434f' stop-opacity='0.282'/%3E%3Cstop offset='0.920' stop-color='%23b5434f' stop-opacity='0.190'/%3E%3Cstop offset='0.950' stop-color='%23b5434f' stop-opacity='0.101'/%3E%3Cstop offset='0.970' stop-color='%23b5434f' stop-opacity='0.049'/%3E%3Cstop offset='0.985' stop-color='%23b5434f' stop-opacity='0.018'/%3E%3Cstop offset='1.000' stop-color='%23b5434f' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3CradialGradient id='w'%3E%3Cstop offset='0.000' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.200' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.350' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.450' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.550' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.620' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.690' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.750' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.800' stop-color='%23fff' stop-opacity='0.944'/%3E%3Cstop offset='0.850' stop-color='%23fff' stop-opacity='0.713'/%3E%3Cstop offset='0.890' stop-color='%23fff' stop-opacity='0.503'/%3E%3Cstop offset='0.920' stop-color='%23fff' stop-opacity='0.338'/%3E%3Cstop offset='0.950' stop-color='%23fff' stop-opacity='0.180'/%3E%3Cstop offset='0.970' stop-color='%23fff' stop-opacity='0.087'/%3E%3Cstop offset='0.985' stop-color='%23fff' stop-opacity='0.032'/%3E%3Cstop offset='1.000' stop-color='%23fff' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='50.28' y1='36.05' x2='19.39' y2='29.20'%3E%3Cstop offset='0.000' stop-color='%23b7b7b7'/%3E%3Cstop offset='0.167' stop-color='%23ededed'/%3E%3Cstop offset='0.333' stop-color='%23cecece'/%3E%3Cstop offset='0.500' stop-color='%23afafaf'/%3E%3Cstop offset='0.667' stop-color='%23828282'/%3E%3Cstop offset='0.833' stop-color='%234f4f4f'/%3E%3Cstop offset='1.000' stop-color='%23000000'/%3E%3C/linearGradient%3E%3Cmask id='d' maskUnits='userSpaceOnUse' x='-10' y='-10' width='84' height='84'%3E%3Crect x='-10' y='-10' width='84' height='84' fill='url(%23l)'/%3E%3C/mask%3E%3Cmask id='n' maskUnits='userSpaceOnUse' x='-10' y='-10' width='84' height='84'%3E%3Cg mask='url(%23d)'%3E%3Cellipse cx='37.00' cy='29.00' rx='27.62' ry='13.00' transform='rotate(-140.0 37.00 29.00)' fill='url(%23w)'/%3E%3C/g%3E%3C/mask%3E%3C/defs%3E%3Cellipse cx='27.00' cy='35.00' rx='27.62' ry='13.00' transform='rotate(165.0 27.00 35.00)' fill='url(%23g)'/%3E%3Cellipse cx='37.00' cy='29.00' rx='27.62' ry='13.00' transform='rotate(-140.0 37.00 29.00)' fill='url(%23r)'/%3E%3Cg mask='url(%23n)'%3E%3Cellipse cx='27.00' cy='35.00' rx='27.62' ry='13.00' transform='rotate(165.0 27.00 35.00)' fill='url(%23g)'/%3E%3C/g%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+<div class="container" id="main">
+    <div class="row">
+        <h2 class="col-md-12 text-center">
+            <b>4EVER</b>: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids<br>
+            <small>arXiv 2026</small>
+        </h2>
+    </div>
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <div class="is-size-5 publication-authors">
+                <span class="author-block"><a href="https://fhahlbohm.github.io/">Florian Hahlbohm<sup>1</sup></a>,</span>
+                <span class="author-block"><a href="https://lfranke.github.io/">Linus Franke<sup>2</sup></a>,</span>
+                <span class="author-block"><a href="https://people.mpi-inf.mpg.de/~golyanik/">Vladislav Golyanik<sup>3</sup></a>,</span>
+                <span class="author-block"><a href="https://graphics.tu-bs.de/people/eisemann">Martin Eisemann<sup>1</sup></a>,</span>
+                <span class="author-block"><a href="https://graphics.tu-bs.de/people/magnor">Marcus Magnor<sup>1,4</sup></a></span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <div class="is-size-5 publication-authors">
+                <span class="author-block is-size-5" style="margin-right: 1em"><sup>1</sup>TU Braunschweig</span>
+                <span class="author-block is-size-5" style="margin-right: 1em"><sup>2</sup>University of Würzburg</span>
+                <span class="author-block is-size-5" style="margin-right: 1em"><sup>3</sup>Max Planck Institute for Informatics, SIC</span>
+                <span class="author-block is-size-5"><sup>4</sup>University of New Mexico</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 col-md-offset-3 text-center">
+            <ul class="nav nav-pills nav-justified">
+                <li><a href="assets/hahlbohm20264ever.pdf"><img src="assets/4ever_paper.avif" height="60px"><h4><strong>Paper</strong></h4></a></li>
+                <li><a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="assets/arxiv.png" height="60px"><h4><strong>arXiv</strong><br><small>Coming Soon</small></h4></a></li>
+                <li><a href="https://github.com/nerficg-project/4ever"><img src="assets/github.png" height="60px"><h4><strong>Code</strong><br><small>Coming Soon</small></h4></a></li>
+                <li><a href="https://fhahlbohm.github.io/4ever/viewer/"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 3 63 53'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0.000' stop-color='%233f7a66' stop-opacity='0.970'/%3E%3Cstop offset='0.200' stop-color='%233f7a66' stop-opacity='0.963'/%3E%3Cstop offset='0.350' stop-color='%233f7a66' stop-opacity='0.944'/%3E%3Cstop offset='0.450' stop-color='%233f7a66' stop-opacity='0.917'/%3E%3Cstop offset='0.550' stop-color='%233f7a66' stop-opacity='0.870'/%3E%3Cstop offset='0.620' stop-color='%233f7a66' stop-opacity='0.816'/%3E%3Cstop offset='0.690' stop-color='%233f7a66' stop-opacity='0.735'/%3E%3Cstop offset='0.750' stop-color='%233f7a66' stop-opacity='0.637'/%3E%3Cstop offset='0.800' stop-color='%233f7a66' stop-opacity='0.531'/%3E%3Cstop offset='0.850' stop-color='%233f7a66' stop-opacity='0.401'/%3E%3Cstop offset='0.890' stop-color='%233f7a66' stop-opacity='0.282'/%3E%3Cstop offset='0.920' stop-color='%233f7a66' stop-opacity='0.190'/%3E%3Cstop offset='0.950' stop-color='%233f7a66' stop-opacity='0.101'/%3E%3Cstop offset='0.970' stop-color='%233f7a66' stop-opacity='0.049'/%3E%3Cstop offset='0.985' stop-color='%233f7a66' stop-opacity='0.018'/%3E%3Cstop offset='1.000' stop-color='%233f7a66' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3CradialGradient id='r'%3E%3Cstop offset='0.000' stop-color='%23b5434f' stop-opacity='0.970'/%3E%3Cstop offset='0.200' stop-color='%23b5434f' stop-opacity='0.963'/%3E%3Cstop offset='0.350' stop-color='%23b5434f' stop-opacity='0.944'/%3E%3Cstop offset='0.450' stop-color='%23b5434f' stop-opacity='0.917'/%3E%3Cstop offset='0.550' stop-color='%23b5434f' stop-opacity='0.870'/%3E%3Cstop offset='0.620' stop-color='%23b5434f' stop-opacity='0.816'/%3E%3Cstop offset='0.690' stop-color='%23b5434f' stop-opacity='0.735'/%3E%3Cstop offset='0.750' stop-color='%23b5434f' stop-opacity='0.637'/%3E%3Cstop offset='0.800' stop-color='%23b5434f' stop-opacity='0.531'/%3E%3Cstop offset='0.850' stop-color='%23b5434f' stop-opacity='0.401'/%3E%3Cstop offset='0.890' stop-color='%23b5434f' stop-opacity='0.282'/%3E%3Cstop offset='0.920' stop-color='%23b5434f' stop-opacity='0.190'/%3E%3Cstop offset='0.950' stop-color='%23b5434f' stop-opacity='0.101'/%3E%3Cstop offset='0.970' stop-color='%23b5434f' stop-opacity='0.049'/%3E%3Cstop offset='0.985' stop-color='%23b5434f' stop-opacity='0.018'/%3E%3Cstop offset='1.000' stop-color='%23b5434f' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3CradialGradient id='w'%3E%3Cstop offset='0.000' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.200' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.350' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.450' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.550' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.620' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.690' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.750' stop-color='%23fff' stop-opacity='1.000'/%3E%3Cstop offset='0.800' stop-color='%23fff' stop-opacity='0.944'/%3E%3Cstop offset='0.850' stop-color='%23fff' stop-opacity='0.713'/%3E%3Cstop offset='0.890' stop-color='%23fff' stop-opacity='0.503'/%3E%3Cstop offset='0.920' stop-color='%23fff' stop-opacity='0.338'/%3E%3Cstop offset='0.950' stop-color='%23fff' stop-opacity='0.180'/%3E%3Cstop offset='0.970' stop-color='%23fff' stop-opacity='0.087'/%3E%3Cstop offset='0.985' stop-color='%23fff' stop-opacity='0.032'/%3E%3Cstop offset='1.000' stop-color='%23fff' stop-opacity='0.000'/%3E%3C/radialGradient%3E%3ClinearGradient id='l' gradientUnits='userSpaceOnUse' x1='50.28' y1='36.05' x2='19.39' y2='29.20'%3E%3Cstop offset='0.000' stop-color='%23b7b7b7'/%3E%3Cstop offset='0.167' stop-color='%23ededed'/%3E%3Cstop offset='0.333' stop-color='%23cecece'/%3E%3Cstop offset='0.500' stop-color='%23afafaf'/%3E%3Cstop offset='0.667' stop-color='%23828282'/%3E%3Cstop offset='0.833' stop-color='%234f4f4f'/%3E%3Cstop offset='1.000' stop-color='%23000000'/%3E%3C/linearGradient%3E%3Cmask id='d' maskUnits='userSpaceOnUse' x='-10' y='-10' width='84' height='84'%3E%3Crect x='-10' y='-10' width='84' height='84' fill='url(%23l)'/%3E%3C/mask%3E%3Cmask id='n' maskUnits='userSpaceOnUse' x='-10' y='-10' width='84' height='84'%3E%3Cg mask='url(%23d)'%3E%3Cellipse cx='37.00' cy='29.00' rx='27.62' ry='13.00' transform='rotate(-140.0 37.00 29.00)' fill='url(%23w)'/%3E%3C/g%3E%3C/mask%3E%3C/defs%3E%3Cellipse cx='27.00' cy='35.00' rx='27.62' ry='13.00' transform='rotate(165.0 27.00 35.00)' fill='url(%23g)'/%3E%3Cellipse cx='37.00' cy='29.00' rx='27.62' ry='13.00' transform='rotate(-140.0 37.00 29.00)' fill='url(%23r)'/%3E%3Cg mask='url(%23n)'%3E%3Cellipse cx='27.00' cy='35.00' rx='27.62' ry='13.00' transform='rotate(165.0 27.00 35.00)' fill='url(%23g)'/%3E%3C/g%3E%3C/svg%3E" height="60px"><h4><strong>Viewer</strong><br><small>Coming Soon</small></h4></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-10 col-md-offset-1 text-center">
+            <video width="100%" controls preload="metadata" playsinline poster="assets/4ever_video_poster.jpg">
+                <source src="assets/4ever_video.mp4" type="video/mp4"/>
+            </video>
+            <h3 class="text-success"><b>TL;DR: Volumetric video without popping, aliasing, and flickering.</b></h3>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-10 col-md-offset-1">
+            <h3>Abstract</h3>
+            <hr>
+            <p class="text-justify">
+                Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the frame rate. Exact Volumetric Ellipsoid Rendering (EVER) removes the first two approximations for static scenes, but it requires a ray tracer, and its hard-edged primitives represent fire and smoke poorly.
+                <br>
+                We present 4EVER, which builds on the observation that exact rendering is affordable in a rasterizer if it is limited to where it matters. First, to render every frame exactly, we represent the scene with 4D ellipsoids, whose temporal slices are 3D ellipsoids, and give them soft Epanechnikov edges and anti-aliasing in space and time. Second, to render in real time, our rasterizer integrates the nearest primitives of every pixel exactly, including their overlap, and blends the remainder in a per-tile depth order, and we regularize our models to concentrate the opacity in the nearest primitives. Third, to capture fast motion, we initialize moving content densely with velocities and give every primitive its own optimizer clock, so that short-lived primitives do not fade out between their observations. On established benchmarks, 4EVER reduces mean squared error over prior art by more than 10% on average, both on full frames and in moving regions. Complemented by a controlled comparison with 4D Gaussians and a WebGL viewer for mobile devices, 4EVER makes exact rendering practical for volumetric video.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-10 col-md-offset-1">
+            <h3>Citation</h3>
+            <hr>
+            <pre><code>@misc{hahlbohm20264ever,
+  title         = {4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids},
+  author        = {Florian Hahlbohm and Linus Franke and Vladislav Golyanik and Martin Eisemann and Marcus Magnor},
+  year          = {2026},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/XXXX.XXXXX},
+}</code></pre>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-10 col-md-offset-1">
+            <h3>Acknowledgements</h3>
+            <hr>
+            We thank Mathias Ivanov, Jon Barron, and Thomas Köhler for helpful discussions on individual components of our method.
+            We also thank Timon Scholz and Kjell Keune for their contributions to the software infrastructure supporting this work.
+            This work was partially funded by the DFG projects “Real-Action VR” (ID 523421583) and “Increasing Realism of Omnidirectional Videos in Virtual Reality” (ID 491805996).
+            <br>
+            <br>
+            <p class="text-justify">
+                The website template was adapted from <a href="https://jonbarron.info/zipnerf/">Zip-NeRF</a>, who
+                borrowed from <a href="http://mgharbi.com/">Michaël Gharbi</a> and <a href="https://dorverbin.github.io/refnerf">Ref-NeRF</a>.
+            </p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
