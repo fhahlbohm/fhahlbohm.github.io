@@ -166,3 +166,10 @@ span.highlight {
 .paper-row:hover > .teaser-column > .one > .two {
   opacity: 1;
 }
+
+/* iOS Safari only applies :hover on tap to elements it considers clickable */
+@media (hover: none) {
+  .paper-row > .teaser-column {
+    cursor: pointer;
+  }
+}
