@@ -236,6 +236,7 @@ h2 {
   width: 160px;
   height: 160px;
   position: absolute;
+  background: var(--bg); /* non-square clips are letterboxed; keep the still image from showing through */
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease-in-out;
