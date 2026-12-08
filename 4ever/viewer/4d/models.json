@@ -1,0 +1,68 @@
+{
+    "defaultVariant": "Epanechnikov",
+    "models": [
+        { "name": "Coffee Martini", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/coffee_martini/gaussian_ours.4ever", "subtitle": "63 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/coffee_martini/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/coffee_martini/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Cook Spinach", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cook_spinach/gaussian_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cook_spinach/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cook_spinach/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Cut Roasted Beef", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cut_roasted_beef/gaussian_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cut_roasted_beef/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/cut_roasted_beef/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Flame Salmon", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_salmon_1/gaussian_ours.4ever", "subtitle": "63 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_salmon_1/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_salmon_1/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Flame Steak", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_steak/gaussian_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_steak/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/flame_steak/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Sear Steak", "group": "Neural 3D Video", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/sear_steak/gaussian_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/sear_steak/constant_ours.4ever", "subtitle": "64 MB · 10 s" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/n3dv/sear_steak/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Flames", "group": "Google Immersive", "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/google_immersive/flames/epanechnikov_ours.4ever", "subtitle": "109 MB · 17 s" }
+        } },
+        { "name": "Face Paint 1", "group": "Google Immersive", "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/google_immersive/face_paint_1/epanechnikov_ours.4ever", "subtitle": "192 MB · 30 s" }
+        } },
+        { "name": "Face Paint 2", "group": "Google Immersive", "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/google_immersive/face_paint_2/epanechnikov_ours.4ever", "subtitle": "64 MB · 10 s" }
+        } },
+        { "name": "Corgi", "group": "SelfCap", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/corgi/epanechnikov_ours.4ever", "subtitle": "64 MB · 5 s" }
+        } },
+        { "name": "Dance", "group": "SelfCap", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/dance/epanechnikov_ours.4ever", "subtitle": "64 MB · 5 s" }
+        } },
+        { "name": "Bike 1", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/bike1/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } },
+        { "name": "Bike 2", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/bike2/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } },
+        { "name": "Corgi 1", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/corgi1/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } },
+        { "name": "Corgi 2", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/corgi2/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } },
+        { "name": "Dance 1", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/dance1/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } },
+        { "name": "Dance 2", "group": "SelfCap, benchmark windows", "speed": 0.25, "variants": {
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/4d/selfcap/dance2/epanechnikov_ours.4ever", "subtitle": "64 MB · 1 s" }
+        } }
+    ]
+}

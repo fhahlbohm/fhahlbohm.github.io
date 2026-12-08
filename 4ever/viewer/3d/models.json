@@ -1,0 +1,95 @@
+{
+    "defaultVariant": "Epanechnikov",
+    "models": [
+        { "name": "Bicycle", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/gaussian_ours.4ever", "subtitle": "333 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/constant_ours.4ever", "subtitle": "336 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/epanechnikov_ours.4ever", "subtitle": "335 MB" }
+        } },
+        { "name": "Bonsai", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/gaussian_ours.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/constant_ours.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/epanechnikov_ours.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Counter", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/gaussian_ours.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/constant_ours.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/epanechnikov_ours.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Flowers", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/gaussian_ours.4ever", "subtitle": "168 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/constant_ours.4ever", "subtitle": "168 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/epanechnikov_ours.4ever", "subtitle": "168 MB" }
+        } },
+        { "name": "Garden", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/gaussian_ours.4ever", "subtitle": "280 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/constant_ours.4ever", "subtitle": "280 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/epanechnikov_ours.4ever", "subtitle": "280 MB" }
+        } },
+        { "name": "Kitchen", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/gaussian_ours.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/constant_ours.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/epanechnikov_ours.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Room", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/gaussian_ours.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/constant_ours.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/epanechnikov_ours.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Stump", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/gaussian_ours.4ever", "subtitle": "252 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/constant_ours.4ever", "subtitle": "252 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/epanechnikov_ours.4ever", "subtitle": "252 MB" }
+        } },
+        { "name": "Treehill", "group": "Mip-NeRF 360, ours", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/gaussian_ours.4ever", "subtitle": "196 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/constant_ours.4ever", "subtitle": "196 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/epanechnikov_ours.4ever", "subtitle": "196 MB" }
+        } },
+        { "name": "Bicycle", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/gaussian_global.4ever", "subtitle": "336 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/constant_global.4ever", "subtitle": "333 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bicycle/epanechnikov_global.4ever", "subtitle": "334 MB" }
+        } },
+        { "name": "Bonsai", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/gaussian_global.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/constant_global.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/bonsai/epanechnikov_global.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Counter", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/gaussian_global.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/constant_global.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/counter/epanechnikov_global.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Flowers", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/gaussian_global.4ever", "subtitle": "168 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/constant_global.4ever", "subtitle": "168 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/flowers/epanechnikov_global.4ever", "subtitle": "168 MB" }
+        } },
+        { "name": "Garden", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/gaussian_global.4ever", "subtitle": "280 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/constant_global.4ever", "subtitle": "280 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/garden/epanechnikov_global.4ever", "subtitle": "280 MB" }
+        } },
+        { "name": "Kitchen", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/gaussian_global.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/constant_global.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/kitchen/epanechnikov_global.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Room", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/gaussian_global.4ever", "subtitle": "84 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/constant_global.4ever", "subtitle": "84 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/room/epanechnikov_global.4ever", "subtitle": "84 MB" }
+        } },
+        { "name": "Stump", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/gaussian_global.4ever", "subtitle": "252 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/constant_global.4ever", "subtitle": "252 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/stump/epanechnikov_global.4ever", "subtitle": "252 MB" }
+        } },
+        { "name": "Treehill", "group": "Mip-NeRF 360, ours with global sort", "variants": {
+            "Gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/gaussian_global.4ever", "subtitle": "196 MB" },
+            "Constant": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/constant_global.4ever", "subtitle": "194 MB" },
+            "Epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/4ever/resolve/main/3d/mipnerf360/treehill/epanechnikov_global.4ever", "subtitle": "195 MB" }
+        } }
+    ]
+}
