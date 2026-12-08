@@ -43,12 +43,12 @@ vec3 sampleHistory(vec2 pos) {
     vec2 p = pos - 0.5;
     vec2 f = fract(p);
     ivec2 base = ivec2(floor(p)) - 1;
-    vec2 w[4] = vec2[](
-        f * (-0.5 + f * (1.0 - 0.5 * f)),
-        1.0 + f * f * (-2.5 + 1.5 * f),
-        f * (0.5 + f * (2.0 - 1.5 * f)),
-        f * f * (-0.5 + 0.5 * f)
-    );
+    // filled element-wise: Mali drivers reject array constructors ("no default precision")
+    vec2 w[4];
+    w[0] = f * (-0.5 + f * (1.0 - 0.5 * f));
+    w[1] = 1.0 + f * f * (-2.5 + 1.5 * f);
+    w[2] = f * (0.5 + f * (2.0 - 1.5 * f));
+    w[3] = f * f * (-0.5 + 0.5 * f);
     ivec2 last = ivec2(uSize) - 1;
     vec3 sum = vec3(0.0);
     for (int j = 0; j < 4; j++)

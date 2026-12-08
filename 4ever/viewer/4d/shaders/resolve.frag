@@ -47,7 +47,10 @@ void main() {
 #ifdef TEMPORAL
     vec4 samples0 = texelFetch(tDepth0, pixel, 0);
     vec4 samples1 = texelFetch(tDepth1, pixel, 0);
-    float mapped[8] = float[](samples0.x, samples0.y, samples0.z, samples0.w, samples1.x, samples1.y, samples1.z, samples1.w);
+    // filled element-wise: Mali drivers reject array constructors ("no default precision")
+    float mapped[8];
+    mapped[0] = samples0.x; mapped[1] = samples0.y; mapped[2] = samples0.z; mapped[3] = samples0.w;
+    mapped[4] = samples1.x; mapped[5] = samples1.y; mapped[6] = samples1.z; mapped[7] = samples1.w;
     // insertion sort: the misses (1 = far) end up last
     for (int i = 1; i < 8; i++) {
         float x = mapped[i];
